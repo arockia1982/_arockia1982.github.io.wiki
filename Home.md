@@ -1,0 +1,97 @@
+Welcome to the _arockia1982.github.io wiki!
+**## Type Script - Basic Syntax**
+
+Your First TypeScript Code
+var message:string = "Hello World" 
+console.log(message)
+
+TypeScript ─ Keywords
+
+break		as		any	   	switch
+case		if		throw	  	else
+var		number		string	   	get
+module		type		instanceof	typeof
+public		private		enum		export
+finally		for		while		void
+null		super		this		new
+in		return		TRUE		FALSE
+any		extends		static		let
+package		implements	interface	function
+new		try		yield		const
+continue	do		catch	
+
+
+**## Comments in TypeScript**
+Single-line comments ( // ) − Any text between a // and the end of a line is treated as a comment
+
+Multi-line comments (/* */) − These comments may span multiple lines.
+
+Example:
+//this is single line comment 
+ 
+/* This is a  
+   Multi-line comment 
+*/
+
+# TypeScript and Object Orientation
+Object − An object is a real time representation of any entity. According to Grady Brooch, every object must have three features −
+
+* State − described by the attributes of an object
+
+* Behavior − describes how the object will act
+
+* Identity − a unique value that distinguishes an object from a set of similar such objects.
+
+* Class − A class in terms of OOP is a blueprint for creating objects. A class encapsulates data for the object.
+
+* Method − Methods facilitate communication between objects.
+
+Example: TypeScript and Object Orientation
+
+class Greeting { 
+   greet():void { 
+      console.log("Hello World!!!") 
+   } 
+} 
+var obj = new Greeting(); 
+obj.greet();
+
+The Any type
+The any data type is the super type of all types in TypeScript. It denotes a dynamic type. Using the any type is equivalent to opting out of type checking for a variable.
+
+Built-in types
+
+Data type		Keyword		Description
+
+Number			number		Double precision 64-bit floating point values. It can be used to 					represent both, integers and fractions.
+String			string		Represents a sequence of Unicode characters
+Boolean			boolean		Represents logical values, true and false
+Void			void		Used on function return types to represent non-returning 					functions
+Null			null		Represents an intentional absence of an object value.
+Undefined		undefined	Denotes value given to all uninitialized variables
+
+
+S.No.	Variable Declaration Syntax & Description
+
+1.	var name:string = ”mary” The variable stores a value of type string
+
+2.	var name:string; The variable is a string variable. The variable’s value is set to undefined by 			         default
+
+3.	var name = ”mary” The variable’s type is inferred from the data type of the value. Here, the                           variable is of the type string
+
+4.	var name; The variable’s data type is any. Its value is set to undefined by default.
+
+Example: Variables in TypeScript
+
+var name:string = "John"; 
+var score1:number = 50;
+var score2:number = 42.50
+var sum = score1 + score2 
+console.log("name"+name) 
+console.log("first score: "+score1) 
+console.log("second score: "+score2) 
+console.log("sum of the scores: "+sum)
+
+
+
+
