@@ -3,8 +3,10 @@ Welcome to the _arockia1982.github.io wiki!
 ## Type Script - Basic Syntax
 
 ## Your First TypeScript Code
-var message:string = "Hello World" \
+```javascript
+var message:string = "Hello World" 
 console.log(message)
+```
 
 ## TypeScript ─ Keywords
 
@@ -29,12 +31,13 @@ Single-line comments ( // ) − Any text between a // and the end of a line is t
 Multi-line comments (/* */) − These comments may span multiple lines.
 
 ### Example:
+```javascript
 //this is single line comment 
  
 /* This is a  
    Multi-line comment 
 */
-
+```
 ## TypeScript and Object Orientation
 Object − An object is a real time representation of any entity. According to Grady Brooch, every object must have three features −
 
@@ -83,16 +86,16 @@ The any data type is the super type of all types in TypeScript. It denotes a dyn
 |4.|	var name; |The variable’s data type is any. Its value is set to undefined by default.|
 
 Example: Variables in TypeScript
-
-var name:string = "John"; \
-var score1:number = 50; \
-var score2:number = 42.50\
-var sum = score1 + score2 \
-console.log("name"+name) \
-console.log("first score: "+score1) \
-console.log("second score: "+score2) \
-console.log("sum of the scores: "+sum)\
-
+```javascript
+var name:string = "John"; 
+var score1:number = 50; 
+var score2:number = 42.50
+var sum = score1 + score2 
+console.log("name"+name) 
+console.log("first score: "+score1) 
+console.log("second score: "+score2) 
+console.log("sum of the scores: "+sum)
+```
 
 
 
