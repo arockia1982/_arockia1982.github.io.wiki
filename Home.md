@@ -97,5 +97,28 @@ console.log("second score: "+score2)
 console.log("sum of the scores: "+sum)
 ```
 
+### TypeScript Variable Scope
+
+* Global Scope − Global variables are declared outside the programming constructs. These variables can be accessed from anywhere within your code.
+
+* Class Scope − These variables are also called fields. Fields or class variables are declared within the class but outside the methods. These variables can be accessed using the object of the class. Fields can also be static. Static fields can be accessed using the class name.
+
+* Local Scope − Local variables, as the name suggests, are declared within the constructs like methods, loops etc. Local variables are accessible only within the construct where they are declared.
 
 
+### Example: Variable Scope
+```javascript
+var global_num = 12          //global variable 
+class Numbers { 
+   num_val = 13;             //class variable 
+   static sval = 10;         //static field 
+   
+   storeNum():void { 
+      var local_num = 14;    //local variable 
+   } 
+} 
+console.log("Global num: "+global_num)  
+console.log(Numbers.sval)   //static variable  
+var obj = new Numbers(); 
+console.log("Global num: "+obj.num_val) 
+```
