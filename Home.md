@@ -38,7 +38,7 @@ Multi-line comments (/* */) − These comments may span multiple lines.
    Multi-line comment 
 */
 ```
-## TypeScript and Object Orientation
+### TypeScript and Object Orientation
 Object − An object is a real time representation of any entity. According to Grady Brooch, every object must have three features −
 
 * State − described by the attributes of an object
@@ -185,7 +185,7 @@ console.log("Global num: "+obj.num_val)
 |/= (Divide and Assignment)|	It divides the left operand with the right operand and assigns the result to the left operand.	|
 
 
-###Miscellaneous Operators
+### Miscellaneous Operators
 1. The negation operator (-)
 ```javascript
 var x:number = 4 
@@ -206,16 +206,18 @@ Test ? expr1 : expr2
 * expr1 − value returned if the condition is true
 * expr2 − value returned if the condition is false
 ```javascript
-var num:number = -2 
-var result = num > 0 ?"positive":"non-positive" 
-console.log(result)
+var num:number = -2;
+var result = num > 0 ?"positive":"non-positive" ;
+console.log(result);
+let x: number = 10, y = 20;
+x > y? console.log('x is greater than y.'): console.log('x is less than or equal to y.')
 ```
-###Type Operators (unary operator)
+### Type Operators (unary operator)
 ```javascript
-var num = 12 
+var num = 12; 
 console.log(typeof num);   //output: number
 ```
-###instanceof
+### instanceof
 
 ### Decision-making structures
 
