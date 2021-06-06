@@ -226,4 +226,18 @@ console.log(typeof num);   //output: number
 |3.|	else…if and nested if statements You can use one ‘if’ or ‘else if’ statement inside another ‘if’ or ‘else if’ statement(s).|
 |4.|	switch statement A ‘switch’ statement allows a variable to be tested against a list of values.|
 
-
+```javascript
+let x: number = 10, y = 20;
+if (x > y) 
+{
+ console.log('x is greater than y.');
+} 
+else if (x < y)
+{
+    console.log('x is less than y.'); //This will be executed
+}
+else if (x == y) 
+{
+    console.log('x is equal to y');
+}
+```
