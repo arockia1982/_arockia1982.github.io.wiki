@@ -185,5 +185,52 @@ console.log("Global num: "+obj.num_val)
 |/= (Divide and Assignment)|	It divides the left operand with the right operand and assigns the result to the left operand.	|
 
 
+###Miscellaneous Operators
+1. The negation operator (-)
+```javascript
+var x:number = 4 
+var y = -x; 
+console.log("value of x: ",x);   //outputs 4 
+console.log("value of y: ",y);   //outputs -4
+```
+2. String Operators: Concatenation operator (+)
+```javascript
+var msg:string = "hello"+"world" 
+console.log(msg)
+```
+3. Conditional Operator (?) (ternary operator)
+```javascript
+Test ? expr1 : expr2
+```
+* Test − refers to the conditional expression
+* expr1 − value returned if the condition is true
+* expr2 − value returned if the condition is false
+```javascript
+var num:number = -2 
+var result = num > 0 ?"positive":"non-positive" 
+console.log(result)
+```
+###Type Operators (unary operator)
+```javascript
+var num = 12 
+console.log(typeof num);   //output: number
+```
+###instanceof
+
+### Decision-making structures
+
+|S.No.	|Statement & Description|
+|-------|-----------|
+|1.|	if statement|
+An ‘if’ statement consists of a Boolean expression followed by one or more statements.|
+
+|2.|	if...else statement
+An ‘if’ statement can be followed by an optional ‘else’ statement, which executes when the Boolean expression is false.|
+
+|3.|	else…if and nested if statements
+You can use one ‘if’ or ‘else if’ statement inside another ‘if’ or ‘else if’ statement(s).|
+
+|4.|	switch statement
+A ‘switch’ statement allows a variable to be tested against a list of values.|
 
 
